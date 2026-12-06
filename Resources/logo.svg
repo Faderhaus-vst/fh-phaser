@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 256 256">
+  <!-- PB-Logo-Muster: dunkle Kachel, Symbol als Strich in der Farbe des Plugins -->
+  <rect x="4" y="4" width="248" height="248" rx="56" fill="#111111"/>
+  <rect x="4.5" y="4.5" width="247" height="247" rx="55.5" fill="none" stroke="#ffffff" stroke-opacity="0.08"/>
+  <g fill="none" stroke="#22b8c8" stroke-width="12" stroke-linecap="round" stroke-linejoin="round">
+    <!-- Phaser: zwei weiche Kerben, Pfeil der Bewegung -->
+    <path d="M56 104 H80 C98 104 98 160 112 160 C126 160 126 104 144 104 C162 104 162 160 176 160 C190 160 190 104 200 104"/>
+    <path d="M100 196 H164"/>
+    <path d="M152 184 L164 196 L152 208"/>
+  </g>
+</svg>
